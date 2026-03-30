@@ -1,0 +1,73 @@
+.todo-list {
+  width: 50%;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.send-btn {
+  margin-left: 0;
+}
+
+.input-field {
+  width: 50%;
+  margin-top: 1rem;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  position: fixed;
+  bottom: 1rem;
+  z-index: 9999999;
+  margin-left: 0;
+}
+
+.input-field button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.input-field button i {
+  margin-left: 0;
+}
+
+.input-field input {
+  color: black;
+}
+
+.delete-btn,
+.done-btn {
+  transition-property: transform;
+  transition-duration: 0.5s;
+}
+
+.delete-btn:hover,
+.done-btn:hover {
+  transform: scale(0.9);
+}
+
+.delete-btn {
+  color: rgb(0, 105, 105);
+}
+
+
+.todo-card:last-child{
+  margin-bottom: 5git branch -M main
+rem;
+}
+
+
+
+@media (orientation: portrait) {
+  .todo-list {
+    width: 90%;
+  }
+
+  .input-field {
+    width: 90%;
+  }
+
+  nav,
+  header {
+    margin-left: 1.5rem;
+  }
+}
